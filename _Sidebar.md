@@ -1,5 +1,6 @@
-* [Home](https://github.com/Netflix/Hystrix/wiki)
-* [Getting Started](https://github.com/Netflix/Hystrix/wiki/Getting-Started)
+* [Home](https://github.com/awslabs/the-qubit-factory/wiki)
+* [Getting Started](https://github.com/awslabs/the-qubit-factory/wiki/Getting-Started)
+<!--
 * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
 * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
 * [Operations](https://github.com/Netflix/Hystrix/wiki/Operations)
@@ -10,3 +11,4 @@
 * [Migration Guide](https://github.com/Netflix/Hystrix/wiki/Migration-Guide)
 * [FAQ : General](https://github.com/Netflix/Hystrix/wiki/FAQ%20:%20General)
 * [FAQ : Operational](https://github.com/Netflix/Hystrix/wiki/FAQ%20:%20Operational)
+-->
