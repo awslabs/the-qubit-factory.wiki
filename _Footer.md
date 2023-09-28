@@ -1,2 +1,2 @@
-**The Qubit Factory, by Glen Evenbly**  
-[Play The Qubit Factory](https://www.thequbitfactory.com) | [Youtube](https://youtube.com/@TheQubitFactory) | [Personal Webpage](https://www.glenevenbly.com)
+**The Qubit Factory, a game by Glen Evenbly**  
+[Play](https://www.thequbitfactory.com) | [Youtube](https://youtube.com/@TheQubitFactory) | [Personal Webpage](https://www.glenevenbly.com)
