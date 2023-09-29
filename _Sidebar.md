@@ -1,5 +1,5 @@
 * [Home](https://github.com/awslabs/the-qubit-factory/wiki)
-* [Getting Started](https://github.com/awslabs/the-qubit-factory/wiki/Getting-Started)
+* [Educational](https://github.com/awslabs/the-qubit-factory/wiki/Educational)
 <!--
 * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
 * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
