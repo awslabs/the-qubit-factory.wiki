@@ -1,4 +1,4 @@
-* [Readme](https://github.com/awslabs/the-qubit-factory/wiki)
+* [Home](https://github.com/awslabs/the-qubit-factory)
 * [Getting Started](https://github.com/awslabs/the-qubit-factory/wiki/Getting-Started)
 <!--
 * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
