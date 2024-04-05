@@ -3,7 +3,7 @@
 </figure>
 <br clear="left">
 
-A puzzle/construction game about manipulating **qubits** (quantum bits) to solve challenges involving quantum technology and computation. Play in your browser at [www.qubitfactory.io](https://www.qubitfactory.io/) or view the [trailer](https://youtu.be/XAQ-XUk9InI) and tutorials [1](https://youtu.be/tvY10d9r3L4), [2](https://youtu.be/7SAgyk74o84) on youtube.
+A puzzle/construction game about manipulating **qubits** (quantum bits) to solve challenges involving quantum technology and computation. Play in your browser at [www.qubitfactory.io](https://www.qubitfactory.io/) or view the [trailer](https://youtu.be/XAQ-XUk9InI) and tutorials [1](https://youtu.be/tvY10d9r3L4), [2](https://youtu.be/7SAgyk74o84) on YouTube.
 
 ## Troubleshooting: 
 
