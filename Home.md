@@ -139,7 +139,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 **Where did you get the graphics for the game?**
 * Most of the graphics were made from scratch using SVG paths, but some of the background textures are from [SVGbackgrounds.com](https://www.svgbackgrounds.com/).
 
-**Why is only the javascript code minified?**
+**Why is the javascript code minified?**
 * Glen Evenbly: Ostensibly this is in order to make the game load slightly faster. In practice this may also be because the codebase is an embarrassing mess and I was not inclined to do a major refactor. I would be amenable to releasing the full code if enough people were interested, but I imagine that it would be difficult for anyone to work with.
 
 ## Disclaimer: 
