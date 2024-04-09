@@ -144,7 +144,13 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 ## Gameplay FAQs:
 **Can the game be changed such that the bonus star criteria is displayed at the start of each level?**
-* Glen Evenbly: In many cases a solution that earns the bonus-star is *significantly* more difficult to build than a regular solution. user to understand the regular solution first before attempting the bonus challenge. 
+* Glen Evenbly: This was a feature requested during the beta testing. However, after some thought, I decided to keep it such that the bonus star criteria is displayed only when the factory is powered on (noting that players can power-on the factory whenever they like). In many cases finding a solution that earns the bonus-star is *significantly* more difficult than a regular solution, such that I believe that it makes more sense for the player to attempt the regular solution first before attempting the bonus challenge. 
+
+**How is priority determined when multiple bits/qubits are attempting to enter the same tile?**
+* For the case of wire crossings there is no set priority (but bits that moved during the previous tick will generally have priority over those that were stationary). For the case of (bit or qubit) combiners priority is given to inputs clockwise from the output direction. 
+
+**Can the qubits within an entangled state be reordered?**
+* Yes (although this was a late addition so is not documented within the game itself). Pressing the left/right arrow keys after selecting a qubit will decrement/increment its order within an entangled state.
 
 ## Disclaimer: 
 _The Qubit Factory_ is set within a fictional reality about robots doing robotty things in a robot factory. The character dialog contained within, written wholly by developer Glen Evenbly, is intended to be humorous and satirical. The opinions, views and practices of characters from within _The Qubit Factory_ do not reflect those of the developers or the developers' employer. 
