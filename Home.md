@@ -144,7 +144,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 ## Gameplay FAQs:
 **Can the game be changed such that the bonus star criteria is displayed at the start of each level?**
-* Glen Evenbly: This was a feature requested during the beta testing. However, after some thought, I decided to keep it such that the bonus star criteria is displayed only when the factory is powered on (noting that players can power-on the factory whenever they like). In many cases finding a solution that earns the bonus-star is *significantly* more difficult than a regular solution, such that I believe that it often makes more sense for the player to attempt the regular solution first before attempting the bonus challenge. 
+* Glen Evenbly: This was something that was requested during the beta testing. However, after some thought, I decided to keep it such that the bonus star criteria is displayed only when the factory is powered on (noting that players can power-on the factory whenever they like). In many cases finding a solution that earns the bonus-star is *significantly* more difficult than a regular solution, such that I believe that it often makes more sense for the player to attempt the regular solution first before attempting the bonus challenge. 
 
 **How is priority determined when multiple bits/qubits are attempting to enter the same tile?**
 * For the case of wire crossings there is no set priority (but bits that moved during the previous tick will generally have priority over those that were stationary). For the case of (bit or qubit) combiners priority is given to inputs clockwise from the output direction. 
