@@ -108,7 +108,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 <hr>
 
 
-## FAQ:
+## FAQs:
 **How was _The Qubit Factory_ made? Did you use game-making software or some other framework?**
 * Glen Evenbly: The game was written using vanilla javascript (and is my first significant project in javascript), and uses SVG-based graphics on the HTML5 canvas. In my job as a research scientist I otherwise usually program in Python or Julia.
 
@@ -141,6 +141,10 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 **Why is the javascript code minified?**
 * Glen Evenbly: Ostensibly this is in order to make the game load slightly faster. In practice this may also be because the codebase is an embarrassing mess and I was not inclined to do a major refactor. I would be amenable to releasing the full code if enough people were interested, but I imagine that it would be difficult for anyone to work with.
+
+## Gameplay FAQs:
+**Can the game be changed such that the bonus star criteria is displayed at the start of each level?**
+* Glen Evenbly: In many cases a solution that earns the bonus-star is *significantly* more difficult to build than a regular solution. user to understand the regular solution first before attempting the bonus challenge. 
 
 ## Disclaimer: 
 _The Qubit Factory_ is set within a fictional reality about robots doing robotty things in a robot factory. The character dialog contained within, written wholly by developer Glen Evenbly, is intended to be humorous and satirical. The opinions, views and practices of characters from within _The Qubit Factory_ do not reflect those of the developers or the developers' employer. 
