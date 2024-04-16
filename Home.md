@@ -23,11 +23,11 @@ The Qubit Factory can controlled via mouse/trackpad or in combination with keybo
 * Erase objects:**RMB (or `E` key then LMB)**.
 * Rotate gate (while placing): **Mouse-scroll (or ◀︎/▶︎ keys)**.
 * Toggle control-gate states: **Double-click (or ALT/OPT-click)**.
-* Copy gate(s): **SHIFT+LMB (+drag to select larger region)**.
+* Copy gate(s): **`SHIFT`+LMB (+drag to select larger region)**.
 * Cut gate(s): **CTRL/CMD+LMB (+drag to select larger region)**.
 * Undo/redo last action: **`Z`/`X` keys**.
 * Select last/next available gate from menu: **`Q`/`W` keys:**.
-* Gate hotkeys (rows 1,2,3): **[1-6], SHIFT+[1-6], CTRL+[1-6]**.
+* Gate hotkeys (rows 1,2,3): **[`1-6`], SHIFT+[1-6], CTRL+[1-6]**.
 * Copy factory layout to clipboard: **CTRL+`C`**.
 * Paste factory from clipboard: **CTRL+`V` (N/A for Firefox; see FAQ)** .
 
