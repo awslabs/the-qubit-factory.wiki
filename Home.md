@@ -29,7 +29,7 @@ The Qubit Factory can controlled via mouse/trackpad or in combination with keybo
 * Select last/next available gate from menu: **`Q`/`W` keys:**.
 * Gate hotkeys (rows 1,2,3): **`[1-6]`, `SHIFT+[1-6]`, `CTRL+[1-6]`**.
 * Copy factory layout to clipboard: **`CTRL+C`**.
-* Paste factory from clipboard: **CTRL+`V` (N/A for Firefox; see FAQ)** .
+* Paste factory from clipboard: **`CTRL+V` (N/A for Firefox; see FAQ)** .
 
 ## Layout Reference: 
 During gameplay, the user alternates between phases of constructing factories and then operating them. An overview of these UI interfaces is given below:
