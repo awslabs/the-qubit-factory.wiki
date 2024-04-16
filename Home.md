@@ -21,14 +21,14 @@ _The Qubit Factory_ is the culmination of a passion project to build a Zachtroni
 The Qubit Factory can controlled via mouse/trackpad or in combination with keyboard. Below is an overview of the controls during **factory construction** (controls reference can also be accessed in-game by pressing `F1` or through the 'employee handbook'):
 * Select, place, interact with objects: **`LMB`**.
 * Erase objects:**RMB (or `E` key then `LMB`)**.
-* Rotate gate (while placing): **Mouse-scroll (or `◀︎/▶︎` keys)**.
-* Toggle control-gate states: **Double-click (or `ALT/OPT+click`)**.
+* Rotate gate (while placing): **`Mouse-scroll` (or `◀︎/▶︎` keys)**.
+* Toggle control-gate states: **`Double-LMB` (or `ALT/OPT+LMB`)**.
 * Copy gate(s): **`SHIFT+LMB` (+drag to select larger region)**.
 * Cut gate(s): **`CTRL/CMD+LMB` (+drag to select larger region)**.
 * Undo/redo last action: **`Z`/`X` keys**.
 * Select last/next available gate from menu: **`Q`/`W` keys:**.
-* Gate hotkeys (rows 1,2,3): **[`1-6`], SHIFT+[1-6], CTRL+[1-6]**.
-* Copy factory layout to clipboard: **CTRL+`C`**.
+* Gate hotkeys (rows 1,2,3): **`[1-6]`, `SHIFT+[1-6]`, `CTRL+[1-6]`**.
+* Copy factory layout to clipboard: **`CTRL+C`**.
 * Paste factory from clipboard: **CTRL+`V` (N/A for Firefox; see FAQ)** .
 
 ## Layout Reference: 
