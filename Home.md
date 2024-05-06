@@ -115,7 +115,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 **Why are Chrome/Edge/Brave/Opera suggested as the preferred browsers for QubitFactory? Why are Firefox/Safari not preferred?**
 * The game was mostly developed/tested on Chrome, so Chrome (or other Chromium-based browsers) should offer the best experience. Limited testing was done on Firefox/Safari (and some browser specific compatibility issues were resolved) so QubitFactory should be, to our best knowledge, still fully functional on these other browsers. 
-* A notable exception to the above is that Firebox is the only browser that does not allow `readText` from the clipboard, so methods to `CTRL-V` paste factories or saves from the clipboard do not work. A workaround is to paste directly into the developer console (F12 key). First create a variable defined by exactly pasting the clipboard data that you are trying to import: `var clipText = <your-pasted-text>`. Then import manually either a single factory from **within a level** as:
+* (Update: as of early 2024 the new releases of Firefox now support `readText` so the following work-around may be disregarded when using a newer version of Firefox). A notable exception to the above is that Firebox is the only browser that does not allow `readText` from the clipboard, so methods to `CTRL-V` paste factories or saves from the clipboard do not work. A workaround is to paste directly into the developer console (F12 key). First create a variable defined by exactly pasting the clipboard data that you are trying to import: `var clipText = <your-pasted-text>`. Then import manually either a single factory from **within a level** as:
 
       Helper.tryImportLayout(JSON.stringify(clipText))
 
