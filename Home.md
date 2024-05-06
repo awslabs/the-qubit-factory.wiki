@@ -28,8 +28,10 @@ The Qubit Factory can controlled via mouse/trackpad or in combination with keybo
 * Undo/redo last action: **`Z`/`X` keys**.
 * Select last/next available gate from menu: **`Q`/`W` keys:**.
 * Gate hotkeys (rows 1,2,3): **`[1-6]`, `SHIFT+[1-6]`, `CTRL+[1-6]`**.
-* Copy factory layout to clipboard: **`CTRL+C`**.
-* Paste factory from clipboard: **`CTRL+V` (N/A for Firefox; see FAQ)** .
+* Copy factory layout to clipboard: **`CTRL+C` (while in a level)**.
+* Paste factory from clipboard: **`CTRL+V` (while in a level)** .
+* Copy save-file to clipboard: **`CTRL+C` (while in the level select)**.
+* Paste save-file from clipboard: **`CTRL+V` (while in the level select)**.
 
 ## Layout Reference: 
 During gameplay, the user alternates between phases of constructing factories and then operating them. An overview of these UI interfaces is given below:
@@ -115,13 +117,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 **Why are Chrome/Edge/Brave/Opera suggested as the preferred browsers for QubitFactory? Why are Firefox/Safari not preferred?**
 * The game was mostly developed/tested on Chrome, so Chrome (or other Chromium-based browsers) should offer the best experience. Limited testing was done on Firefox/Safari (and some browser specific compatibility issues were resolved) so QubitFactory should be, to our best knowledge, still fully functional on these other browsers. 
-* (Update: as of early 2024 the new releases of Firefox now support `readText` so the following work-around may be disregarded when using a newer version of Firefox). A notable exception to the above is that Firebox is the only browser that does not allow `readText` from the clipboard, so methods to `CTRL-V` paste factories or saves from the clipboard do not work. A workaround is to paste directly into the developer console (F12 key). First create a variable defined by exactly pasting the clipboard data that you are trying to import: `var clipText = <your-pasted-text>`. Then import manually either a single factory from **within a level** as:
-
-      Helper.tryImportLayout(JSON.stringify(clipText))
-
-   or an entire save profile from **the level select** as: 
-
-      Helper.importSave(clipText)
+* Prior to early 2024 the Firefox did not support the `readText` method, so pre-2024 versions of Firefox will not support the `CTRL-V` functionality to paste a level / save-file from the clipboard. 
 * QubitFactory appears to be more performant on Chromium (steadily maintaining 120fps on macbook or windows laptop/desktop), while giving lower fps when using Firefox/Safari on the same hardware. The reasons for this are not obvious, but some limited benchmarking revealed that certain operations involving the HTML5 canvas were more than 100x slower on Firefox/Safari than on Chromium. Switching to the 'simple' graphics mode in the options menu (which removes much of the gradients/shadows/transparencies) can boost performance if this is an issue. 
 * Glen Evenbly: While trying to get things to work properly on Safari the **"Why can't you just be normal!"** meme sprung to mind more than once. 
 
