@@ -33,7 +33,7 @@ During gameplay, the user alternates between phases of constructing factories an
 <br clear="left">
 
 During factory construction the main features that players interact with are:
-* gate selection: for selecting object to place (alternative: `[` and `]` keys).
+* gate selection: for selecting object to place (see Gate hotkeys).
 * eraser tool: for clearing gates and wires (alternative: Right-click or `E` key).
 * blueprint selection: for storing/selecting different factory designs.
 * undo/redo buttons (alternative: `Z` and `X` keys).
