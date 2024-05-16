@@ -5,14 +5,6 @@
 
 A puzzle/construction game about manipulating **qubits** (quantum bits) to solve challenges involving quantum technology and computation. Play in your browser at [www.qubitfactory.io](https://www.qubitfactory.io/) or view the [trailer](https://youtu.be/XAQ-XUk9InI) and tutorials [1](https://youtu.be/tvY10d9r3L4), [2](https://youtu.be/7SAgyk74o84) on YouTube.
 
-## Troubleshooting: 
-
-Encounter a bug or have suggestions for improvements? Either open an issue on the repo or email feedback@thequbitfactory.com.
-
-If you encounter a crash then a solution could be to check that your browser is up-to-date (since _The Qubit Factory_ makes use of some Javascript features that may not be compatible with older browser versions). When reporting a crash it would be helpful if you could include the error message output to the browser console (usually accessed by `F12`). 
-
-If you are experiencing low frame rates then please try switching to the 'simple graphics' setting from the options menu, which removes much of the gradient / transparency effects in order to improve performance (see also the FAQ).
-
 ## About: 
 _The Qubit Factory_ is the culmination of a passion project to build a Zachtronics-style puzzle game about quantum computing. During the game users are challenged to construct circuits in order to manipulate **bits** and **qubits** (quantum bits) to find creative solutions to computational tasks, with an emphasis on distinguishing how qubits differ from the familiar bits used in regular computers. The game mechanics are based around authentic quantum theory, components, algorithms and protocols (many of which are vital to construction and utilization of present-day quantum devices), with the goal of allowing users to gain some (scientifically accurate!) understanding of quantum technology. _The Qubit Factory_ is intended to be a fun and engaging experience that is accessible to those without a prior background in quantum. However, towards the later levels, it will also to provide a **significant** challenge (and a useful educational resource) to quantum students throughout undergraduate, graduate and post-graduate educational levels.
 
@@ -148,6 +140,14 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 **Can the qubits within an entangled state be reordered?**
 * Yes (although this was a late addition so is not documented within the game itself). Pressing the left/right arrow keys after selecting a qubit will decrement/increment its order within an entangled state.
+
+## Troubleshooting: 
+
+Encounter a bug or have suggestions for improvements? Either open an issue on the repo or email feedback@thequbitfactory.com.
+
+If you encounter a crash then a solution could be to check that your browser is up-to-date (since _The Qubit Factory_ makes use of some Javascript features that may not be compatible with older browser versions). When reporting a crash it would be helpful if you could include the error message output to the browser console (usually accessed by `F12`). 
+
+If you are experiencing low frame rates then please try switching to the 'simple graphics' setting from the options menu, which removes much of the gradient / transparency effects in order to improve performance (see also the FAQ).
 
 ## Disclaimer: 
 _The Qubit Factory_ is set within a fictional reality about robots doing robotty things in a robot factory. The character dialog contained within, written wholly by developer Glen Evenbly, is intended to be humorous and satirical. The opinions, views and practices of characters from within _The Qubit Factory_ do not reflect those of the developers or the developers' employer. 
