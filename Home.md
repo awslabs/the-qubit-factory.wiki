@@ -3,7 +3,14 @@
 </figure>
 <br clear="left">
 
-A puzzle/construction game about manipulating **qubits** (quantum bits) to solve challenges involving quantum technology and computation. Play in your browser at [www.qubitfactory.io](https://www.qubitfactory.io/) or view the [trailer](https://youtu.be/XAQ-XUk9InI) and tutorials [1](https://youtu.be/tvY10d9r3L4), [2](https://youtu.be/7SAgyk74o84) on YouTube.
+A puzzle/construction game about manipulating **qubits** (quantum bits) to solve challenges involving quantum technology and computation. Play in your browser at [www.qubitfactory.io](https://www.qubitfactory.io/).
+
+View the YouTube videos: 
+* [Trailer](https://youtu.be/XAQ-XUk9InI).
+* [Gameplay introduction](https://youtu.be/tvY10d9r3L4).
+* [Classical versus quantum error correction](https://youtu.be/7SAgyk74o84).
+
+Read the corresponding [arXiv preprint](https://arxiv.org/abs/2406.11995).
 
 ## About: 
 _The Qubit Factory_ is a Zachtronics-style puzzle game about quantum computing. During the game users are challenged to construct circuits in order to manipulate **bits** and **qubits** (quantum bits) to find creative solutions to computational tasks, with an emphasis on distinguishing how qubits differ from the familiar bits used in regular computers. The game mechanics are based around authentic quantum theory, components, algorithms and protocols (many of which are vital to the construction and utilization of present-day quantum devices), with the goal of allowing users to gain some (scientifically accurate!) understanding of quantum technology. _The Qubit Factory_ is intended to be a fun and engaging experience that is accessible to those without a prior background in quantum. However, towards the later levels, it will also to provide a _**significant**_ challenge (and a useful educational resource) to quantum students throughout undergraduate, graduate and post-graduate educational levels.
@@ -62,7 +69,7 @@ _The Qubit Factory_ provides accurate simulation of quantum/classical circuits (
 However, despite these limitations, very many important quantum concepts, protocols and algorithms can still be accurately represented in _The Qubit Factory_ including quantum state tomography, quantum error correction, entanglement distillation, quantum repeaters, quantum teleportation, super-dense coding, the Bernstein–Vazirani algorithm and much more!
 
 ## Notation: 
-_The Qubit Factory_ is intended to be accessible to users without prior knowledge of quantum circuits, thus it makes use of symbolic representations rather than standard technical circuit notation; here we provide a guide illustrating the connection between the two different representations for those already familiar with the latter. Note that the gates used in _The Qubit Factory_ are also explained in-game via the 'Employee Handbook'.
+_The Qubit Factory_ is intended to be accessible to users without prior knowledge of quantum circuits, thus it makes use of symbolic representations rather than standard technical circuit notation; here we provide a guide illustrating the connection between the two different representations for those already familiar with the latter (see also the [arXiv preprint](https://arxiv.org/abs/2406.11995) for additional details). Note that the gates used in _The Qubit Factory_ are also explained in-game via the 'Employee Handbook'.
 
 <hr>
 <dl>
