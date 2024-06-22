@@ -1,6 +1,6 @@
 * [Home](https://github.com/awslabs/the-qubit-factory/wiki)
 * [Educational](https://github.com/awslabs/the-qubit-factory/wiki/Educational)
-* [Educational](https://github.com/awslabs/the-qubit-factory/wiki/Patch-Notes)
+* [Patch Notes](https://github.com/awslabs/the-qubit-factory/wiki/Patch-Notes)
 <!--
 * [How it Works](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
 * [How To Use](https://github.com/Netflix/Hystrix/wiki/How-To-Use)
