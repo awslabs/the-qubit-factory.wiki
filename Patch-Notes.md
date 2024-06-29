@@ -2,6 +2,7 @@ Patch notes (post release):
 
 v1.0.9
 * Fixed Handbook 11 entry [cos(theta)^2 --> cos(theta/2)^2].
+* Random number generator is now seeded each time a factory is run; this ensures that, when using "step-back" to rewind the calculation, all probabilistic events will give the same result when re-run. No more save-scumming, ya dirty cheaters!
 
 v1.0.8
 * Fixed bonus star not properly triggering on QIII.B.
