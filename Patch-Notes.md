@@ -4,7 +4,7 @@ v1.1.0 - Some more substantial changes this time:
 * Added an additional tutorial level "T:F Making Amends", which is designed to tutorialize selecting different factory save states (via the blueprint icons) and the copy/paste system for blocks of factory components. This change should *NOT* break existing save files (as far as I am able to test...).
 * Fixed Handbook 11 entry [cos(theta)^2 --> cos(theta/2)^2].
 * Random number generator is now seeded each time a factory is run; this ensures that, when using "step-back" to rewind the calculation, all probabilistic events will give the same result when re-run. No more save-scumming, ya dirty cheaters!
-* "QI.A: Inversion"
+* Rewrote the briefing for "QI.A: Inversion" to bring attention to the introduction of the journal notes.
 
 v1.0.8
 * Fixed bonus star not properly triggering on QIII.B.
