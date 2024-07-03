@@ -1,5 +1,8 @@
 Patch notes (post release):
 
+v1.1.1 - Quick fix:
+* Re-adjusted the arrows linking conceptually similar levels in the level selection to properly account for the addition of the extra tutorial with the previous update,
+
 v1.1.0 - Some more substantial changes this time:
 * Added an additional tutorial level "T:F Making Amends", which is designed to tutorialize selecting different factory save states (via the blueprint icons) and the copy/paste system for blocks of factory components. This change should *NOT* break existing save files (as far as I am able to test...).
 * Fixed Handbook 11 entry [cos(theta)^2 --> cos(theta/2)^2].
