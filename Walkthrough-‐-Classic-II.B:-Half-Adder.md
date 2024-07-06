@@ -1,8 +1,9 @@
-### Learning Objectives:
+### Learning Objectives
 * This level requires players to form `XOR` and `AND` logic gates.
-* These components form a half-adder, with is the key sub-routine of a binary adder.
+* Usage of these gates will be pivotal in solving later challenges (and is pivotal to classical computing in general).
+* This particular setup also forms a half-adder, with is the key sub-routine of a binary adder.
 
-### Solution:
+### Solution
 1. The `XOR` is formed from a control acting with an inversion gate.
 2. The `AND` is formed from a control acting with a re-zero gate.
 
