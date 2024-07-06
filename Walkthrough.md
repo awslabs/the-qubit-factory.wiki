@@ -15,3 +15,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [CII.C: Memory](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.C:-Memory)
 
 [CII.D: Ternary](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.D:-Ternary)
+
+[CII.E: Repetition](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.E:-Repetition)
