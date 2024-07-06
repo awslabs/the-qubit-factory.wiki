@@ -1,6 +1,6 @@
 ### Learning Objectives
-* The level requires players to swap the state of two bits using logic gates, so could be considered an advanced exercise in Boolean logic.
-
+* The level challenges players to determine a hidden function (represented by the _multi-control device_) through a judicious choice of inputs into the function.
+* This problem is introduced to provide an example where the quantum version of a problem (introduced later) can be solved more efficiently than the equivalent classical problem (via the Bernstein–Vazirani algorithm). Technically speaking, this algorithm was designed to prove an oracle separation between complexity classes BQP and BPP.
 
 ### Solution
 1. Three different sets of inputs are prepared (`[1,0,0]`, `[0,1,0]`, `[0,0,1]`) and fed into the device.
