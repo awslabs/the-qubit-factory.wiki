@@ -19,3 +19,7 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [CII.E: Repetition](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.E:-Repetition)
 
 [CII.F: Swap Meet](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.F:-Swap-Meet)
+
+[CII.G: Quality Control](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.G:-Quality-Control)
+
+### Classic III:
