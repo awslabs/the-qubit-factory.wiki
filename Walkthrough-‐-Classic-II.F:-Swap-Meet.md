@@ -1,7 +1,7 @@
 ### Learning Objectives
 * The level requires players to swap the state of two bits using logic gates, so could be considered an advanced exercise in Boolean logic.
 * The intended solution reproduces the _XOR swap algorithm_, an algorithm used in classical computing that can swap two variables without using a temporary variable for intermediate storage.
-* Although the _XOR swap algorithm_ has limited practical usage on modern CPUs, the quantum version (presented later) is much more useful given that qubits cannot simply be copied as bits can.
+* Although the _XOR swap algorithm_ has limited practical usage on modern CPUs, the quantum version (presented later) is more useful given that qubits cannot simply be copied as bits can.
 
 ### Solution
 1. Three `XOR` gates are composed together, replicating the standard _XOR swap algorithm_.
