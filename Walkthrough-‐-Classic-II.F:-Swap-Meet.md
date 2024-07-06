@@ -1,13 +1,10 @@
 ### Learning Objectives
 * The level requires players to swap the state of two bits using logic gates, so could be considered an advanced exercise in Boolean logic.
-* The intended solution reproduces the _XOR swap algorithm_, an algorithm used in classical computing that can swap two variables without using a temporary variable.
+* The intended solution reproduces the _XOR swap algorithm_, an algorithm used in classical computing that can swap two variables without using a temporary variable for intermediate storage.
 * Although the _XOR swap algorithm_ has limited practical usage on modern CPUs, the quantum version (presented later) is much more useful given that qubits cannot simply be copied as bits can.
 
 ### Solution
-This solution implements a basic repetition code of length-3.
-1. The initial bit stream is duplicated into two additional copies.
-2. The three streams are then sent through the noisy channel in parallel.
-3. The machinery then determines and outputs the majority value from each triplet of bits.
+1. Three `XOR` gates are composed together, replicating the standard _XOR swap algorithm_.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/24df4533-315c-47e3-bc90-ba1d4d824231)
 
