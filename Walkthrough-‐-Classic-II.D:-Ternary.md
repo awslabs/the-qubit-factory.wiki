@@ -1,7 +1,8 @@
-### Learning Objectives:
-* This level requires players to create the separate out every third bit from a stream.
+### Learning Objectives
+* The level requires players to separate out every third bit from a stream.
+* This requires the player to think creatively; while a creation gate set on alternating (`0`,`1`,`0`,`1`...) can easily separate out every second bit a different strategy is needed here.
 
-### Solution:
+### Solution
 1. A set of three bits is created (`0`,`0`,`1`).
 2. These bits propagate around a closed loop containing a control.
 3. The control direct bits to the two exits via a combiner.
