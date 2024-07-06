@@ -1,5 +1,5 @@
 ### Learning Objectives:
-* This level requires players to create single-bit memory.
+* This level requires players take the (discrete) derivative of a stream of bits.
 
 ### Solution:
 1. The bit stream is duplicated and the duplicated stream is padded with a `0` bit (generated from a creation gate).
