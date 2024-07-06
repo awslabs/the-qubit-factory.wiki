@@ -3,7 +3,8 @@
 
 ### Solution:
 1. A set of three bits is created (`0`,`0`,`1`).
-2. These bits propagate around a closed loop containing a control which is used to direct bits via a combiner.
+2. These bits propagate around a closed loop containing a control.
+3. The control direct bits to the two exits via a combiner.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/f763d16a-b077-4e9f-8595-a75568d5d25e)
 
