@@ -1,9 +1,10 @@
 ### Learning Objectives
 * The player is challenged construct a logical `AND` without the use of re-zero gates.
-* Solutions require the player to construct a circuit that would be equivalent to a `FOR` or a `WHILE` loop in higher-level languages.
+* This level touches on the topic of universality in logic gates; many of the components in _The Qubit Factory_ are not strictly necessary as an equivalent result could be produced using combinations of other components. 
 
 ### Solution
-1. 
+1. Bits from input `B` are split into two different channels, via a control with a combiner gate, depending on the bits from input `A`.
+2. Bits in the upper channel are set to `0` via a creation gate.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/529d92d1-36ff-43cd-b6bd-764a3d80163f)
 
