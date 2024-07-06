@@ -25,3 +25,7 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 ### Classic III:
 
 [CIII.A: Strict Equality](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.A:-Strict-Equality)
+
+[CIII.B: AND Frugality](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.B:-AND-Frugality)
+
+
