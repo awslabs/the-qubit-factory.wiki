@@ -6,7 +6,7 @@
 1. (Left) Bits are merged into a single line with a sync (to ensure a proper zip merge) and a combiner. Delays are also used to prevent system clogging.
 2. (Right) A creation gate is configured to produce alternating bits (0,1,0,1...). These are fed into a control (acting on a combiner) to separate every second bit into a new line.
 
-
+![Solution](https://github.com/awslabs/the-qubit-factory/blob/main/images/CIIA.png)
 
 Level File (copy then paste into Qubit Factory)
 ```javascript
