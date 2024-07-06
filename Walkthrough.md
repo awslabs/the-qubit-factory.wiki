@@ -5,4 +5,6 @@ There are often many different ways that a single problem within _The Qubit Fact
 ### Classic II:
 [CII.A: Bandwidth](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.A:-Bandwidth)
 
+[CII.B: Half Adder](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.B:-Half-Adder)
+
 [CII.D: Ternary](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-II.D:-Ternary)
