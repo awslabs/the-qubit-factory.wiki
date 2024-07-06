@@ -1,5 +1,6 @@
 ### Learning Objectives
 * The level challenges players to determine whether two strings of bits are the same for every entry.
+* Solutions require the player to construct a circuit that would be equivalent to a `FOR` or a `WHILE` loop in higher-level languages.
 
 ### Solution
 1. The main part of the solution consists of a bit-wise comparison between the two strings, which immediately sends a signal `0` to the output if a discrepancy is detected.
