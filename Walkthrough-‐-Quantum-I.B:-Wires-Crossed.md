@@ -1,11 +1,10 @@
 ### Learning Objectives
-* The player is challenged to inter-convert between bits and qubits.
-* x
+* The player is challenged to inter-convert between bits and qubits, with the purpose of teaching the usage of measurement and bit-to-qubit components.
+* Importantly, the input qubits are all aligned on a common axis otherwise the inter-conversion would not be possible.
 
 ### Solution
-1. Each rotate gate is inverted by an equal rotation in the opposite direction.
-2. Each flip gate is inverted by an identical flip gate.
-3. The sequence of gates is inverted by applying the individual inverse gates in *reverse* order.
+1. Bits are converted to qubits via the bit-to-qubit components.
+2. Qubits are converted to bits via the measurement components.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/4b96f8bb-d443-4102-b574-7ad65f525d48)
 
