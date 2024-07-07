@@ -1,5 +1,5 @@
 ### Learning Objectives
-* This level also serves as an introduction to entangled states, wavefunction collapse, and correlations in measurement outcomes. 
+* This level serves as an introduction to entangled states, wavefunction collapse, and correlations in measurement outcomes. 
 * The player is challenged provided a device that generates pairs of entangled qubits and a single measurement component. By measuring one qubit from each entangled pair players can observe that the other qubit also collapses into a pure state (contingent of the measurement outcome). 
 
 ### Solution
