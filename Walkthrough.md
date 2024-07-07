@@ -58,4 +58,6 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QII.A: Measure x1, Cut x2](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.A:-Measure-x1,-Cut-x2)
 
+[QII.B: Discernment](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.B:-Discernment)
+
 
