@@ -1,7 +1,6 @@
 ### Learning Objectives
-* Build familiarity with flip and rotate quantum gates.
-* Understand how to invert an individual gates.
-* Understand how to invert a sequence gates.  
+* Understanding that flip and rotate gates are invertible.  
+* Understanding that flip and rotate operations do not commute.
 
 ### Solution
 1. A rotate gate is inverted by an equal rotation in the opposite direction.
