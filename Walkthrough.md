@@ -45,3 +45,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [QI.C: Dice Roll](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.C:-Dice-Roll)
 
 [QI.D: Lossy](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.D:-Lossy)
+
+[QI.D: Straight Shooter](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.E:-Straight-Shooter)
