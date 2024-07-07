@@ -46,4 +46,4 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QI.D: Lossy](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.D:-Lossy)
 
-[QI.D: Straight Shooter](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.E:-Straight-Shooter)
+[QI.E: Straight Shooter](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.E:-Straight-Shooter)
