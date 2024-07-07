@@ -3,7 +3,7 @@
 * This level also serves as a tutorial for the state analyzer and its use in calculating expected values. 
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement.
+1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
 2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/6340b01a-2361-4c68-a8d2-452a7240dd51)
