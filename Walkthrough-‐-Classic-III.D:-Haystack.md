@@ -3,7 +3,7 @@
 
 ### Solution
 1. A series of three identical devices is enacted on the main line. Each device outputs a `0` unless the preceding bit that entered was a `1`.
-2. A `1` bit is output from the third device if and only if at least four sequential bits were in the `1` state. In this case the bit is sent to the output.
+2. A `1` bit is output from the third device if and only if at least four sequential bits were in the `1` state. In this case the `1` bit is sent to the output.
 3. The solution also includes a counter, which outputs a `0` bit once ten bits have passed through.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/86a0aec8-270d-4d25-9e1c-0b5f06346ef9)
