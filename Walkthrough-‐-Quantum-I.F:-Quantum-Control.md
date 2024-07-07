@@ -1,5 +1,5 @@
 ### Learning Objectives
-* This level is intended to introduce the quantum version of the control.
+* This level is intended to introduce the quantum version of the control and its usage in conjunction with a rotation gate.
 * Players are challenged to rotate one set of qubits conditional on the state of a second set of qubits. 
 
 ### Solution
