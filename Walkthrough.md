@@ -48,4 +48,6 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QI.E: Straight Shooter](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.E:-Straight-Shooter)
 
-[QI.E: Quantum Control](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.F:-Quantum-Control)
+[QI.F: Quantum Control](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.F:-Quantum-Control)
+
+[QI.G: Quantum Control II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-I.G:-Quantum-Control-II)
