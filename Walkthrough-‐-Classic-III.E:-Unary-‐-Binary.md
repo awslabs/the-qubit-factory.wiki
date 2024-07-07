@@ -1,10 +1,10 @@
 ### Learning Objectives
-* The player is challenged to identify a particular sequence within a string of bits, requiring sophisticated logical reasoning and use of control gates.
+* The player is challenged to encode a number in binary.
 
 ### Solution
-1. A series of three identical devices is enacted on the main line. Each device outputs a `0` unless the preceding bit that entered was a `1`.
-2. A `1` bit is output from the third device if and only if at least four sequential bits were in the `1` state. In this case the `1` bit is sent to the output.
-3. The solution also includes a counter, which outputs a `0` bit once ten bits have passed through.
+This solution implements a binary adder, which is initialized in the `0000` state and incremented for each `1` bit from the input.
+1. The upper part of the factory implements the binary adder.
+2. The lower section checks for a `0` bit signaling the end of the input, at which time the 4-bit number is sent to the output.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/0bc0d626-241c-40d9-86bd-1047852819d1)
 
