@@ -1,10 +1,12 @@
 ### Learning Objectives
-* This level requires players to form a full adder to compute the sum of two 64-bit numbers.
+* Build familiarity with flip and rotate quantum gates.
+* Understand how to invert an individual gates.
+* Understand how to invert a sequence gates.  
 
 ### Solution
-This solution follows a straight-forward implementation of a full adder.
-1. The lower components compute and output the binary sum of three bits (i.e. the two inputs and the carry).
-2. The upper components compute the carry bit and loop it around to the next cycle. 
+1. A rotate gate is inverted by an equal rotation in the opposite direction.
+2. A flip gate is inverted by an identical flip gate.
+3. A sequence of gates is inverted by applying the individual inverse gates in *reverse* order.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/c546ea82-ef94-4dbf-8bbf-76f4d3580fa1)
 
