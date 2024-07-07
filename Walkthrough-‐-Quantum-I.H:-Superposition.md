@@ -1,6 +1,6 @@
 ### Learning Objectives
 * The player must understand representations of qubits as a superposition in a chosen basis in order to transform a set of input qubits to match the output qubits shown.
-* Ordinarily an appropriate transform could be determined through visual inspection. However, in this level the input qubits are given as superpositions in either the `Z` or the `X` basis rather than as points on the Bloch sphere, so players must re-adjust the qubits bases in order to easily determine the appropriate transformation.
+* Ordinarily an appropriate transform could be determined through visual inspection. However, in this level the input qubits are given as superpositions in either the `Z` or the `X` basis rather than as points on the Bloch sphere, so players must re-adjust the qubits bases in order to easily determine the appropriate transformations.
 
 ### Solution
 Appropriate transformations can be determined through visual inspection once the bases of the input qubits are adjusted manually.
