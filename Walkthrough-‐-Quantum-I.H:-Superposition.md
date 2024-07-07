@@ -1,6 +1,6 @@
 ### Learning Objectives
-* The player is challenged to find a pair of gates  
-* This level also serves as a tutorial for the state analyzer and its use in calculating expected values. 
+* The player must understand representations of qubits as a superposition in a chosen basis in order to transform a set of input qubits to match the output qubits shown.
+* Ordinarily an appropriate transform could be determined through visual inspection. However, in this level the input qubits are given as superpositions in either the `Z` or the `X` basis rather than as points on the Bloch sphere, so players must re-adjust the qubits bases in order to easily determine the appropriate transformation.
 
 ### Solution
 1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
