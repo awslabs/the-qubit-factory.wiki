@@ -3,8 +3,9 @@
 * Ordinarily an appropriate transform could be determined through visual inspection. However, in this level the input qubits are given as superpositions in either the `Z` or the `X` basis rather than as points on the Bloch sphere, so players must re-adjust the qubits bases in order to easily determine the appropriate transformation.
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+Appropriate transformations can be determined through visual inspection once the bases of the input qubits are adjusted manually.
+1. The appropriate transformation for the top rail is seen to be a rotation by `-5π/8`.
+2. The appropriate transformation for the bottom rail is seen to be a flip about the `Z` axis.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/57cdf83d-aaad-405e-a5ea-e2b87f676b27)
 
