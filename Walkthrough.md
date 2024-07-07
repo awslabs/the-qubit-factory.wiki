@@ -30,5 +30,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [CIII.C: XOR Frugality](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.C:-XOR-Frugality)
 
-
+[CIII.D: Haystack](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.D:-Haystack)
 
