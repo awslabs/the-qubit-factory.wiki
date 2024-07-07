@@ -32,3 +32,4 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [CIII.D: Haystack](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.D:-Haystack)
 
+[CIII.E: Unary - Binary](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Classic-III.E:-Unary-%E2%80%90-Binary)
