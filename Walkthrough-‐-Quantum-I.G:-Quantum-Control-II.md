@@ -3,7 +3,7 @@
 * Players are challenged to add the rotational states on pairs of qubits. 
 
 ### Solution
-1. The factory implements both `X` and `Z` flips on the `B` input qubit contingent on the `A` input qubits being in the `-Z` eigenstate. 
+1. The factory implements both `X` and `Z` flips on the `B` input qubit contingent on the `A` input qubit being in the `-Z` eigenstate. 
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/10580171-2d77-4803-9c92-feb3008a386f)
 
