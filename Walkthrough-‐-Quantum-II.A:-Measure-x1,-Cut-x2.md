@@ -1,10 +1,10 @@
 ### Learning Objectives
-* The player is challenged understand the probabilistic outcome of measurements on qubits. 
-* This level also serves as a tutorial for the state analyzer and its use in calculating expected values. 
+* This level also serves as an introduction to entangled states, wavefunction collapse, and correlations in measurement outcomes. 
+* The player is challenged provided a device that generates pairs of entangled qubits and a single measurement component. By measuring one qubit from each entangled pair players can observe that the other qubit also collapses into a pure state (contingent of the measurement outcome). 
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. One qubit from each pair is measured then conditionally flipped (identical to level QI.E) to produce the desired `+Z` eigenstate.
+2. The second qubit from each pair rotated -90deg (conditional on the measurement outcome of the first qubit) to produce the desired `+Z` eigenstate.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/977f9510-fc86-4454-8038-c841062eff5b)
 
