@@ -5,7 +5,7 @@
 
 ### Solution
 1. A measurement is taken on the Z axis, which produces either `+Z` or `-Z` eigenstates.
-2. Qubits are flipped conditional on the first measurement outcome, which produces the uniform `+Z` eigenstates as desired.
+2. Qubits are then flipped conditional on the first measurement outcome, which produces the uniform `+Z` eigenstates as desired.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/f166b20a-4f29-475c-8ce7-e63512ff85bb)
 
