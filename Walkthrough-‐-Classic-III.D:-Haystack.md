@@ -1,5 +1,5 @@
 ### Learning Objectives
-* The player is challenged to identify a particular sequence within a string on bits, requiring sophisticate used of control gates.
+* The player is challenged to identify a particular sequence within a string on bits, requiring sophisticated logical reasoning and use of control gates.
 
 ### Solution
 1. A series of three identical devices is enacted on the main line. Each device outputs a `0` unless the preceding bit that entered was a `1`.
