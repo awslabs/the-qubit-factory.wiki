@@ -3,8 +3,9 @@
 * This level serves as an introduction to state tomography; by utilizing a measurement outcome on the first copy of each state the axis of measurement on the second copy can be adjusted to maximize the likelihood of distinguishing the eigenstates.
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. Qubits from input `B` are measured with axis set at -45deg (identical to level QI.D).
+2. If the measurement result was `0`, indicating that the qubit was likely in the `+Z` eigenstate, then the qubit from `A` is measured along the `Z` axis. 
+3. If the measurement result was `1`, indicating that the qubit was likely in the `+X` eigenstate, then the qubit from `A` is measured along the `X` axis. 
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/43c7f25d-bfc8-46b3-ab72-757243c42ab7)
 
