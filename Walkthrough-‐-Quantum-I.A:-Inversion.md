@@ -1,11 +1,11 @@
 ### Learning Objectives
-* Understanding that flip and rotate gates are invertible.  
-* Understanding that flip and rotate operations do not commute.
+* The player is challenged to invert a sequence of rotate and flip gates acting on a stream of qubits.
+* The solution requires an understanding of how to invert individual flip and rotate gates, and how to compose these operations in the correct order.
 
 ### Solution
-1. A rotate gate is inverted by an equal rotation in the opposite direction.
-2. A flip gate is inverted by an identical flip gate.
-3. A sequence of gates is inverted by applying the individual inverse gates in *reverse* order.
+1. Each rotate gate is inverted by an equal rotation in the opposite direction.
+2. Each flip gate is inverted by an identical flip gate.
+3. The sequence of gates is inverted by applying the individual inverse gates in *reverse* order.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/c546ea82-ef94-4dbf-8bbf-76f4d3580fa1)
 
