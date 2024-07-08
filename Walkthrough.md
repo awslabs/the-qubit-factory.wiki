@@ -60,6 +60,8 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QII.B: Discernment](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.B:-Discernment)
 
+[QII.C: Drive-by XOR](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.C:-Drive%E2%80%90by-XOR)
+
 ### Quantum III:
 
 [QIII.A: Try, Try, Try Again](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.A:-Try,-Try,-Try-Again)
