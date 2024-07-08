@@ -1,6 +1,6 @@
 ## Welcome Factory Employees
 
-Contained here is an archive of factory solutions (excluding the tutorials and the introductory _Classic I_ levels).
+Contained here is an archive of factory solutions (excluding the tutorials and the introductory Classic-I levels).
 * Each solution is presented with an overview of the concepts that the level is intended to convey. The importance of these concepts are contextualized within the framework of classical / quantum computing technology.
 * In addition to a brief description and a screenshot, each solution contains a copyable file that allows employees to paste the solution within their own factory.
 * Solutions are intended to provide the minimum needed to complete each level, although not necessarily to satisfy the bonus criteria. Employees seeking bonus stars must earn them through their own advanced designs!
