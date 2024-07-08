@@ -1,6 +1,6 @@
 ### Learning Objectives
 * This level challenges the player to create entangled pairs of qubits shared between two parties, without directly sending any qubits from one party to the other.
-* The solution to this level realizes a for of _repeater_ for a quantum network.
+* The solution to this level realizes a form of _repeater_ for a quantum network.
 
 ### Solution
 1. Both parties (i.e. on the top and bottom of the factory) create Bell-pairs of entangled qubits and send half of each pair to the center.
