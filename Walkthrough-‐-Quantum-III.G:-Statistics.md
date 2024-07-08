@@ -1,6 +1,6 @@
 ### Learning Objectives
 * The player is challenged to distinguish between qubits that are in a pure state versus those that are in a maximally mixed state (realized as being half of a Bell pair).
-* To solve this level players must realize that there is a measurement setting for which an unentangled, pure state qubit will give a deterministic result. Conversely, they must realize that a maximally mixed qubit will always give a 50/50 result regardless of the measurement setting.
+* To solve this level players must understand that there is a measurement setting for which an unentangled, pure state qubit will give a deterministic result. Similarly, they must understand that a maximally mixed qubit will always give a 50/50 result regardless of the measurement setting.
 
 ### Solution
 1. Half of the qubits are measured in the vertical axis and half in the horizontal axis.
