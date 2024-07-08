@@ -1,10 +1,9 @@
 ### Learning Objectives
-* The player is challenged understand the probabilistic outcome of measurements on qubits. 
-* This level also serves as a tutorial for the state analyzer and its use in calculating expected values. 
+* The level requires players to swap the state of two qubits using gates.
+* This swap protocol is useful is many existing realizations of quantum computers, in particular for architectures where each qubit occupies a fixed location and cannot be moved. 
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. Three `CNOT` gates are composed together, replicating the solution used for classical bits in level CII.F.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/adf1b97a-aff6-4a12-b0e7-be383a5e8989)
 
