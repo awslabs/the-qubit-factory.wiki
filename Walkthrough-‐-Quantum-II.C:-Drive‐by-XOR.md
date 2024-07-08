@@ -3,9 +3,9 @@
 * 
 
 ### Solution
-1. A CNOT is performed from A-to-B, such that B now represents the XOR of A with B.
-2. The state of B is transferred to α via a CNOT.
-3. A second CNOT is performed from A-to-B in order to return B to its original state.
+1. A CNOT is performed from `A` to `B`, such that `B` now represents the XOR of `A` with `B`.
+2. The state of `B` is transferred to `α` via a CNOT.
+3. A second CNOT is performed from `A` to `B` in order to return `B` to its original state.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/c20950a3-d61b-43b4-b9e8-c5df1b8e4e4a)
 
