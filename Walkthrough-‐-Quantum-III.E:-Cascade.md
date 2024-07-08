@@ -5,7 +5,7 @@
 ### Solution
 There are many viable strategies for solving this problem; the one presented here is an extension of the strategy used to solve QII.B.
 1. Each sequence of identical qubits is distributed over four separate lines. 
-2. The qubits on the first line is measured with axis set at -45°.
+2. The qubit on the first line is measured with axis set at -45°.
 3. The qubit on the second line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis). 
 4. The qubit on the third line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis). 
 4. The qubit on the fourth line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis), and the result is sent to the output.
