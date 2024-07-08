@@ -4,7 +4,7 @@
 
 ### Solution
 1. One qubit from each pair is measured then conditionally flipped (identical to level QI.E) to produce the desired `+Z` eigenstate.
-2. The second qubit from each pair rotated -90deg (conditional on the measurement outcome of the first qubit) to produce the desired `+Z` eigenstate.
+2. The second qubit from each pair rotated -90° (conditional on the measurement outcome of the first qubit) to produce the desired `+Z` eigenstate.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/977f9510-fc86-4454-8038-c841062eff5b)
 
