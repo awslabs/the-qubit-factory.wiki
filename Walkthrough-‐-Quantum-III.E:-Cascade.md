@@ -4,8 +4,11 @@
 
 ### Solution
 There are many viable strategies for solving this problem; the one presented here is an extension of the strategy used to solve QII.B.
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. Each sequence of identical qubits is distributed over four separate lines. 
+2. The qubits on the first line is measured with axis set at -45°.
+3. The qubit on the second line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis). 
+4. The qubit on the third line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis). 
+4. The qubit on the fourth line is measured (on the `+Z` axis is the previous result was a `0`, else measured on the `-X` axis), and the result is sent to the output.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/e73624a4-568b-495f-a05b-eb51345f0d2d)
 
