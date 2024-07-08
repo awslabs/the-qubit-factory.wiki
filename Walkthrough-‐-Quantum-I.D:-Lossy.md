@@ -3,8 +3,8 @@
 * The inputs qubits are either in the `+Z` or `+X` eigenstates, hence this demonstrates to the player a situation where different qubit states cannot be perfectly distinguished.
 
 ### Solution
-1. An initial measurement is set at -45deg, which gives an 85% chance of the `+Z` eigenstate returning a `0` result and an 85% chance of the `+X` eigenstate returning a `1` result.
-2. A creation gate creates `+Z` qubits on the right hand side, which are rotated +90deg conditional on the first measurement result. 
+1. An initial measurement is set at -45°, which gives an 85% chance of the `+Z` eigenstate returning a `0` result and an 85% chance of the `+X` eigenstate returning a `1` result.
+2. A creation gate creates `+Z` qubits on the right hand side, which are rotated +90° conditional on the first measurement result. 
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/5192a91e-ab67-4a3f-bd2c-7a10a3bce6eb)
 
