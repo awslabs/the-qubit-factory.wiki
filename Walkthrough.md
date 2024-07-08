@@ -62,6 +62,8 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QII.C: Drive-by XOR](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.C:-Drive%E2%80%90by-XOR)
 
+[QII.D: Drive-by AND](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.D:-Drive%E2%80%90by-AND)
+
 ### Quantum III:
 
 [QIII.A: Try, Try, Try Again](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.A:-Try,-Try,-Try-Again)
