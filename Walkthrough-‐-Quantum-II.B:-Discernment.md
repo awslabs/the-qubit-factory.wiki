@@ -3,7 +3,7 @@
 * This level serves as an introduction to state tomography; by utilizing a measurement outcome on the first copy of each state the axis of measurement on the second copy can be adjusted to maximize the likelihood of distinguishing the eigenstates.
 
 ### Solution
-1. Qubits from input `B` are measured with axis set at -45deg (identical to level QI.D).
+1. Qubits from input `B` are measured with axis set at -45° (identical to level QI.D).
 2. If the measurement result was `0`, indicating that the qubit was likely in the `+Z` eigenstate, then the qubit from `A` is measured along the `Z` axis. 
 3. If the measurement result was `1`, indicating that the qubit was likely in the `+X` eigenstate, then the qubit from `A` is measured along the `X` axis. 
 
