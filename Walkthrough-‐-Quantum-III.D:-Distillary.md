@@ -1,5 +1,5 @@
 ### Learning Objectives
-* The player is challenged to transform a given entangled state on three qubits into a maximally entangled state (Bell pair) on two qubits. To do so players must properly understand the wavefunction collapse when a single qubit from an entangled state is measured.
+* The player is challenged to transform a given entangled state on three qubits into a maximally entangled state (Bell pair) on two qubits. To do so players must properly understand the _wavefunction collapse_ when a single qubit from an entangled state is measured.
 * This level serves as an introduction to entanglement distillation, which is employed in several later levels.
 
 ### Solution
