@@ -1,9 +1,11 @@
 ### Learning Objectives
-* This level represents an implementation of the CHSH game.
-* To complete this level players must utilize the entanglement shared by Alice and Bob to achieve a win rate greater than would be possible with a classical hidden-variable theory.
+* This level is based on an implementation of the CHSH game.
+* To complete this level players must utilize the entanglement shared by Alice and Bob to achieve a win rate greater than would be possible with a classical hidden-variable theory. This demonstrates to the player that quantum correlations can be, in some sense, _stronger_ than classical correlations.
 
 ### Solution
-1. 
+1. Alice sets her measurements at 90° and 0° (for inputs `0` and `1` respectively).
+2. Bob sets his measurements at 45° and 135° (for inputs `0` and `1` respectively).
+3. These setting are such that the difference between Alice and Bobs measurement axis is 135° if both have received a `1` bit, else it is 45°.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/b56436fb-5868-47af-b05f-ea94de6ac9a8)
 
