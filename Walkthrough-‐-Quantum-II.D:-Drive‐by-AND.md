@@ -1,12 +1,12 @@
 ### Learning Objectives
-* The player is challenged produce the quantum equivalent of an XOR gate.
-* This task can be accomplished using a similar construction to the classical case, replacing a controlled-inversion with the quantum CNOT (or controlled X-flip).
-* A key difference from the classical XOR gate is that the qubits in the initial two channels must be returned to their original states, with the result stored in a separate third channel.
+* The player is challenged produce the quantum equivalent of an AND gate (also known as the _Toffoli gate_).
+* This task is significantly more difficult than producing the classical AND gate; this follows since the quantum version needs to be reversible while the classical version does not.
+* A key difference from the classical AND gate is that the qubits in the initial two channels must be returned to their original states, with the result stored in a separate third channel. This usage of a third channel is necessary in order to realize the AND gate while allowing the full circuit to be reversible.
 
 ### Solution
-1. A CNOT is performed from `A` to `B`, such that `B` now represents the XOR of `A` with `B`.
-2. The state of `B` is transferred to `α` via a CNOT.
-3. A second CNOT is performed from `A` to `B` in order to return `B` to its original state.
+The solution here follows the Sleator-Weinfurter construction. 
+1. Controlled rotations of +90° are performed from `A` to `α` and from from `B` to `α`.
+2. A controlled rotation of -90° is performed from `A XOR B` to `α`.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/b7f73f41-2cc0-48da-910c-48fe8dc0a5e6)
 
