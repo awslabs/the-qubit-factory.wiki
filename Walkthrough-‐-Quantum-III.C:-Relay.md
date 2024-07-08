@@ -4,7 +4,7 @@
 
 ### Solution
 1. Both parties (i.e. on the top and bottom of the factory) create Bell-pairs of entangled qubits and send half of each pair to the center.
-2. In the center the qubits coming from top and bottom are entangled together (creating a four-qubit entangled state), then these qubits are measured.
+2. In the center, the qubits coming from top and bottom are entangled together (creating a four-qubit entangled state), then these qubits are measured.
 3. The measurement results are distributed back to the top and bottom segments of the factory, where they enact conditional flips on the remaining two qubits from the four-qubit entangled state.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/a5e8b5bd-74ab-486a-8451-3c6c805d88c2)
