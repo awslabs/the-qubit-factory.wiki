@@ -1,6 +1,7 @@
 ### Learning Objectives
 * The player is challenged produce the quantum equivalent of an XOR gate.
-* 
+* This task can be accomplished using a similar construction to the classical case, replacing a controlled-inversion with the quantum CNOT (or controlled X-flip).
+* A key difference from the classical XOR gate is that the qubits in the initial two channels must be returned to their original states, with the result stored in a separate third channel.
 
 ### Solution
 1. A CNOT is performed from `A` to `B`, such that `B` now represents the XOR of `A` with `B`.
