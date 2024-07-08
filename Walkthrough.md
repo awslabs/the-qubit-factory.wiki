@@ -65,3 +65,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [QIII.A: Try, Try, Try Again](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.A:-Try,-Try,-Try-Again)
 
 [QIII.B: Swap Meet II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.B:-Swap-Meet-II)
+
+[QIII.C: Relay](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.C:-Relay)
