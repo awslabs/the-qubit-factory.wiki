@@ -1,10 +1,14 @@
 ### Learning Objectives
 * The player is challenged to encode two bits of data into a single qubit, and then to retrieve one of these bits.
-* 
+* This level addresses a common beginner misconception: given that bits have two states and thar qubits have (infinitely) many states, it should be possible to store multiple bits of data in a single qubit, right?
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. A pair of flip gates is used, oriented +45° and -45°, to encode the pair of bits into a single qubit in the following manner:
+> * (0, 0; ↑)
+> * (0, 1; →)
+> * (1, 1; ↓)
+> * (1, 0; ←)
+2. The qubit is then measured at +45° to extract the first bit or at -45° to extract the second bit. 
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/1ca26a5c-cc35-49aa-9d17-ae0205189aa8)
 
