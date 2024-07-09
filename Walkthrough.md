@@ -64,6 +64,8 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QII.D: Drive-by AND](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.D:-Drive%E2%80%90by-AND)
 
+[QII.E: Lock and Key](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.E:-Lock-and-Key)
+
 [QII.F: Analysis](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.F:-Analysis)
 
 [QII.G: Magic Mirror](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.G:-Magic-Mirror)
