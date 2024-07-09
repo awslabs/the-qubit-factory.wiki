@@ -5,7 +5,7 @@
 
 ### Solution
 The solution involves effectively mirroring the original circuit, but with the following stipulations:
-1. Rotation gates have their direction reversed. 
+1. Rotation gates have their direction reversed compared to their mirror counterparts. 
 2. Flip gates have the same orientation as their mirror counterparts.
 2. Controls have the same orientation as their mirror counterparts.
 
