@@ -92,4 +92,4 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [H.A: Superdense?](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.A:-Superdense%3F)
 
-[H.B: Beam Me Up](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.B:-Superdense%3F)
+[H.B: Beam Me Up](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.B:-Beam-Me-Up)
