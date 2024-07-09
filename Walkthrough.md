@@ -68,6 +68,8 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [QII.G: Magic Mirror](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.G:-Magic-Mirror)
 
+[QII.H: Even Odds](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-II.H:-Even-Odds)
+
 ### Quantum III:
 
 [QIII.A: Try, Try, Try Again](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Quantum-III.A:-Try,-Try,-Try-Again)
