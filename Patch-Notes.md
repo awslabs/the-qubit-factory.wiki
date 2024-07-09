@@ -3,7 +3,7 @@ v1.1.2
 * Removed the game dimming when the window focus is lost.
 * Fixed a bug where the robot dialogue would disappear when the window refocused.
 * Changed the bonus criteria for level QII.H.
-* Slightly reworked level QII.E and added a journal entry. 
+* Slightly reworked level QII.E and added a journal entry (users who have already played this level on their save file will have to clear the level with the `C` button to see these changes). 
 
 v1.1.1 - Quick fix:
 * Re-adjusted the arrows linking conceptually similar levels in the level selection to properly account for the addition of the extra tutorial with the previous update,
