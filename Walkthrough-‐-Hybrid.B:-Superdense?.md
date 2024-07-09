@@ -7,7 +7,7 @@
 The solution follows the standard quantum teleportation protocol:
 1. The data qubit is entangled with one of the qubits from the Bell pair.
 2. The two qubits at the source are measured on perpendicular axis, and the measurement results are transmitted to the destination.
-3. The second qubit from the Bell pair is flipped on the `X` and `Z` axis conditional on the transmitted measurement results.
+3. The second qubit from the Bell pair is flipped on the `X` and `Z` axes conditional on the transmitted measurement results.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/354a1ef0-c579-400b-b4a5-f5ec84f7b0f9)
 
