@@ -1,5 +1,6 @@
 Patch notes (post release):
 v1.1.2
+* Added a link on the title screen to the (newly created) game walkthrough.
 * Removed the game dimming when the window focus is lost.
 * Fixed a bug where the robot dialogue would disappear when the window refocused.
 * Changed the bonus criteria for level QII.H.
