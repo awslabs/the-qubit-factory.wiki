@@ -1,0 +1,17 @@
+### Learning Objectives
+* The player is challenged undo the action of a (relatively complicated) quantum circuit. 
+* Successful completion of this task requires players to understand how controlled-flip and controlled-rotation gates can be inverted.
+* This level demonstrates than any quantum circuit, not matter how complicated, can still be reversed. 
+
+### Solution
+The solution involves effectively mirroring the original circuit, but with the following stipulations:
+1. Rotation gates have their direction reversed. 
+2. Flip gates have the same orientation as their mirror counterparts.
+2. Controls have the same orientation as their mirror counterparts.
+
+![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/c4d86b46-c8dc-46f6-8972-ab83c3ba8057)
+
+Level File (copy then paste into Qubit Factory)
+```javascript
+{"name":"QII.G: Magic Mirror","tag":"quantChallengeC","version":"v1.1.1","tiles":[75,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,75,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,3,5,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,4,78,-1,3,70,2,68,2,62,2,62,64,62,2,62,2,68,2,70,6,-1,-1,4,62,2,70,2,72,2,68,64,68,2,72,2,70,2,62,5,-1,4,6,4,2,68,2,62,2,72,64,72,2,62,2,68,2,5,1,-1,1,-1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,84,84,-1,1,-1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,-1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,-1,3,2,2,5,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,77,74,2,2,2,6,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],"gates":[[0,0,"qCreate","free",1,0,0,1,44],[0,13,"qCreate","free",3,1,0,1,44],[1,13,"qCreate","free",0,2,0,1,45],[9,6,"qCombine","free",0,0,0,1,-1],[9,7,"qCombine","free",0,0,0,1,-1],[9,8,"qCombine","free",0,0,0,1,-1],[2,6,"qControl","free",0,0.785398163397,0,0,-1],[4,7,"qControl","free",0,0,0,0,-1],[6,7,"qControl","free",2,-1.570796326795,0,0,-1],[8,8,"qControl","free",2,-2.356194490192,0,0,-1],[4,6,"qFlip","free",0,0,0,0,-1],[4,8,"qFlip","free",0,1.570796326795,0,0,-1],[4,8,"qFlip","free",0,0.785398163397,1,0,-1],[6,8,"rotate","free",0,1.570796326795,0,0,-1],[2,7,"rotate","free",0,1.570796326795,0,0,-1],[2,7,"rotate","free",0,0.785398163397,1,0,-1],[8,6,"rotate","free",0,5.497787143782,0,0,-1],[6,6,"rotate","free",0,3.926990816987,0,0,-1],[6,6,"rotate","free",0,0.785398163397,1,0,-1],[8,7,"qFlip","free",0,0.785398163397,0,0,-1],[8,7,"qFlip","free",0,0.785398163397,1,0,-1],[18,5,"qCompare","free",0,0.392699081699,0,2,-1],[18,0,"qCreate","free",1,0,0,2,44],[10,8,"qControl","free",2,-2.356194490192,0,0,-1],[12,7,"qControl","free",2,-1.570796326795,0,0,-1],[14,7,"qControl","free",0,0,0,0,-1],[16,6,"qControl","free",0,0.785398163397,0,0,-1],[16,9,"trash","free",0,0.785398163397,0,0,-1],[17,9,"trash","free",0,0.785398163397,0,0,-1],[14,6,"qFlip","free",0,0,0,0,-1],[10,6,"rotate","free",0,0.785398163397,0,0,-1],[12,8,"rotate","free",0,4.712388980385,0,0,-1],[10,7,"qFlip","free",0,0.785398163397,0,0,-1],[10,7,"qFlip","free",0,0.785398163397,1,0,-1],[12,6,"rotate","free",0,2.356194490192,0,0,-1],[12,6,"rotate","free",0,3.926990816987,1,0,-1],[14,8,"qFlip","free",0,1.570796326795,0,0,-1],[14,8,"qFlip","free",0,1.570796326795,1,0,-1],[16,7,"rotate","free",0,4.712388980385,0,0,-1],[16,7,"rotate","free",0,1.570796326795,1,0,-1]]}
+```
