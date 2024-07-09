@@ -1,6 +1,6 @@
 ### Learning Objectives
 * The player is challenged to prepare a two-qubit state such that matching measurements on both qubits will always give matching results (regardless of the measurement settings).
-* A solution to this level is to prepared a maximally entangled state, specifically an even superposition (↑↑ + ↓↓).
+* A solution to this level is to prepare a maximally entangled state, specifically an even superposition (↑↑ + ↓↓).
 
 ### Solution
 1. Two lines of qubits in the `+Z` state are created.
