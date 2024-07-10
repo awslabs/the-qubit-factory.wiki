@@ -95,3 +95,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [H.B: Beam Me Up](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.B:-Beam-Me-Up)
 
 [H.C: Correction I](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.C:-Correction-I)
+
+[H.D: Back-to-Front](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.D:-Back%E2%80%90to%E2%80%90Front)
