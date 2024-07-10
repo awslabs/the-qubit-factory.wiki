@@ -2,7 +2,7 @@
 * The player is challenged to construct a quantum error correction (QEC) code in order to send qubits through a noisy channel while surpassing a set accuracy threshold.
 
 ### Solution
-The solution follows a bit-flip code:
+The solution realizes a bit-flip code:
 1. The data qubit is entangled with two ancillas then the three-qubit entangled state is sent through the noisy channel.
 2. The state is disentangled (i.e. by inverting the previous entangling circuit) and the ancillas are measured.
 3. Corrections are performed on the data qubit contingent on the measurement outcomes.
