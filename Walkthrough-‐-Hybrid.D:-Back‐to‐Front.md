@@ -3,8 +3,9 @@
 * The successful completion of this task realizes a key component of the Bernstein–Vazirani algorithm (utilized later in level H.D+).
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. The axes of the controls are set at 45° and 90°.
+2. The target gates for the two controls are set as X-flips.
+3. Either `+X` or `-X` eigenstates are sent into the target gates; if the `-X` eigenstate is sent then the control qubit flips about the axis of the control (i.e. either 45° or 90°).
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/dee28add-e58c-42c9-888f-7c9a04b927bf)
 
