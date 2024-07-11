@@ -104,5 +104,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 ### Hybrid Plus: 
 
-[H.A+: Superdense!](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.A--:-Superdense!)
+[H.A+: Superdense!](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.A%E2%80%90Plus:-Superdense!)
 
