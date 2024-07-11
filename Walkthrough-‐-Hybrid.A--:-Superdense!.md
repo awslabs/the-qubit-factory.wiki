@@ -4,7 +4,7 @@
 
 ### Solution
 The solution follows a standard implementation of superdense coding:
-1. `X` and `Z` flips are applied to the source half of the Bell pair (conditional on the two bits that one would like to encode), and the qubit is sent to the destination.
+1. `X` and `Z` flips are applied to the source half of the Bell pair (conditional on the two bits that are to be transmitted), and the qubit is sent to the destination.
 2. The sent qubit is disentangled with the destination half of the Bell pair. These two qubits are then measured to retrieve the two bits of encoded data.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/a23f333b-ed21-4f9f-8b39-f279b50bd84a)
