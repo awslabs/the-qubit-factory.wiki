@@ -150,7 +150,7 @@ _The Qubit Factory_ is intended to be accessible to users without prior knowledg
 
 ## Troubleshooting: 
 
-Encounter a bug or have suggestions for improvements? Either open an issue on the repo or email feedback@thequbitfactory.com.
+Encounter a bug or have suggestions for improvements? Either open an issue on the repo or email glen.evenbly@gmail.com.
 
 If you encounter a crash then a solution could be to check that your browser is up-to-date (since _The Qubit Factory_ makes use of some Javascript features that may not be compatible with older browser versions). When reporting a crash it would be helpful if you could include the error message output to the browser console (usually accessed by `F12`). 
 
