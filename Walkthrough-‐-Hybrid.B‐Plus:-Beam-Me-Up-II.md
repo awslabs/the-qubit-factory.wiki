@@ -1,13 +1,12 @@
 ### Learning Objectives
-* The player is challenged to transport qubits from one side of the factory to the other, under the restriction that only classical bits can be directly transmitted. 
-* The source / destination share *weakly* entangled qubit pairs to be used as a resource.
-* This level can be solved via an implementation of the quantum teleportation protocol.
+* The player is challenged to transport qubits from one side of the factory to the other, under the restriction that only classical bits can be directly transmitted. The source / destination share *weakly* entangled qubit pairs to be used as a resource.
+* Similar to the preceding level (H.B) this can be solved via an implementation of the quantum teleportation protocol. However, entanglement distillation must be used to distill strongly (or maximally) entangled qubits before the teleportation protocol can be (reliably) implemented.
 
 ### Solution
-The solution follows the standard quantum teleportation protocol:
-1. The data qubit is entangled with one of the qubits from the Bell pair.
-2. The two qubits at the source are measured on perpendicular axis, and the measurement results are transmitted to the destination.
-3. The second qubit from the Bell pair is flipped on the `X` and `Z` axes conditional on the transmitted measurement results.
+The solution implements entanglement distillation to create maximally entangled qubit pairs before following the standard quantum teleportation protocol:
+1. Two of the weakly-entangled pairs are entangled together using two CNOTs; this creates a four qubit entangled state.
+2. Two qubits from the four-qubit entangled state are measured (one at the source, one at the destination). If either measurement result is `1` then the remaining qubits are discarded. If both measurement results are `0` then the remaining two qubits are known to be in a maximally entangled state.
+3. The standard quantum teleportation protocol is then implemented using the maximally entangled qubit pairs.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/a443c536-87ee-484c-9f9c-93f7b64950c5)
 
