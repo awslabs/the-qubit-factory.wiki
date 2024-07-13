@@ -5,7 +5,7 @@
 ### Solution
 The solution implements entanglement distillation to create maximally entangled qubit pairs before following the standard quantum teleportation protocol:
 1. Two of the weakly-entangled pairs are entangled together using two CNOTs; this creates a four qubit entangled state.
-2. Two qubits from the four-qubit entangled state are measured (one at the source, one at the destination). If either measurement result is `1` then the remaining qubits are discarded. If both measurement results are `0` then the remaining two qubits are known to be in a maximally entangled state.
+2. Two qubits from the four-qubit entangled state are measured (one at the source, one at the destination). If either measurement result is `0` then the remaining qubits are discarded. If both measurement results are `1` then the remaining two qubits are known to be in a maximally entangled state.
 3. The standard quantum teleportation protocol is then implemented using the maximally entangled qubit pairs.
 
 ![image](https://github.com/awslabs/the-qubit-factory/assets/141962782/a443c536-87ee-484c-9f9c-93f7b64950c5)
