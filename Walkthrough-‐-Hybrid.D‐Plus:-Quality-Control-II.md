@@ -1,10 +1,10 @@
 ### Learning Objectives
-* The player is challenged understand the probabilistic outcome of measurements on qubits. 
-* This level also serves as a tutorial for the state analyzer and its use in calculating expected values °↑↓←→. 
+* The level challenges players to determine a hidden function (represented by the _multi-control device_) through a judicious choice of inputs into the function.
+* This problem is introduced to provide an example where the quantum version of a problem (introduced later) can be solved more efficiently than the equivalent classical problem (via the Bernstein–Vazirani algorithm). Technically speaking, this algorithm was designed to prove an oracle separation between complexity classes BQP and BPP.
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. Three different sets of inputs are prepared (`[1,0,0]`, `[0,1,0]`, `[0,0,1]`) and fed into the device.
+2. The target bit from each set of inputs is then sent to the output.
 
 ![image](https://github.com/user-attachments/assets/d065a752-06b2-4b88-ab9c-68ab8071b560)
 
