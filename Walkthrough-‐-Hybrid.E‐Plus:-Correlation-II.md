@@ -1,10 +1,11 @@
 ### Learning Objectives
-* The player is challenged understand the probabilistic outcome of measurements on qubits. 
-* This level also serves as a tutorial for the state analyzer and its use in calculating expected values °↑↓←→. 
+* The player is challenged to distinguish between (symmetric / anti-symmetric) maximally entangled state and product states via measurements of each qubit.
 
 ### Solution
-1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
-2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+1. Both qubits from each pair are measured on the Z-axis.
+2. If the results from the first two qubits differ then all subsequent measurement results from the second channel are flipped.
+3. If a differing measurement result is found (indicating that the original qubits were in a product state) then a `1` bit is output.
+4. If no measurement differences are found then a `0` bit (set with a large delay) is output.
 
 ![image](https://github.com/user-attachments/assets/e049d14e-ce35-4e2f-b511-06ee1a0112b4)
 
