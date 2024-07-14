@@ -1,10 +1,11 @@
 ### Learning Objectives
-* The level challenges players to determine a hidden function (represented by the _multi-control device_) through a judicious choice of inputs into the function.
-* This problem is introduced to provide an example where the quantum version of a problem (introduced later) can be solved more efficiently than the equivalent classical problem (via the Bernstein–Vazirani algorithm). Technically speaking, this algorithm was designed to prove an oracle separation between complexity classes BQP and BPP.
+* The level presents the quantum version of level CII.G; players are challenged to determine a hidden function (represented by the _multi-control device_) through a judicious choice of input into the function.
+* This task can be solved via the Bernstein–Vazirani algorithm with only `O(1)` inputs, as compared to the classical problem which requires `O(N)` inputs. This algorithm proves an oracle separation between complexity classes BQP and BPP.
 
 ### Solution
-1. Three different sets of inputs are prepared (`[1,0,0]`, `[0,1,0]`, `[0,0,1]`) and fed into the device.
-2. The target bit from each set of inputs is then sent to the output.
+The solution follows a standard implementation of the Bernstein–Vazirani algorithm:
+* Inputs to the control channels are fixed as the `+X` eigenstate, and the input to the target channel is fixed as the `-X` eigenstate.
+* Each control input is flipped if the corresponding channel implements a CNOT on the target qubit.
 
 ![image](https://github.com/user-attachments/assets/d065a752-06b2-4b88-ab9c-68ab8071b560)
 
