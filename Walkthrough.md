@@ -111,3 +111,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 [H.C+: Correction II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.C%E2%80%90Plus:-Correction-II)
 
 [H.D+: Quality Control II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.D%E2%80%90Plus:-Quality-Control-II)
+
+[H.E+: Correlation II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.E%E2%80%90Plus:-Correlation-II)
