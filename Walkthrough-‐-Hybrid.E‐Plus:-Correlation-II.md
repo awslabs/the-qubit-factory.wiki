@@ -1,5 +1,5 @@
 ### Learning Objectives
-* The player is challenged to distinguish between (symmetric / anti-symmetric) maximally entangled state and product states via measurements of each qubit.
+* The player is challenged to distinguish between (symmetric / anti-symmetric) maximally entangled states and product states via measurements of each qubit.
 
 ### Solution
 1. Both qubits from each pair are measured on the Z-axis.
