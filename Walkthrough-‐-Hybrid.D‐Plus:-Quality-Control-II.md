@@ -1,0 +1,14 @@
+### Learning Objectives
+* The player is challenged understand the probabilistic outcome of measurements on qubits. 
+* This level also serves as a tutorial for the state analyzer and its use in calculating expected values °↑↓←→. 
+
+### Solution
+1. The measurement component on the top rail is set (slightly) closer to anti-alignment with the input qubits. This setting increases the odds of returning a `1` measurement to 69% as desired.
+2. On the bottom rail, the first measurement is set to return a 50-50 result. The second two measurements return 50-50 and 0-100 results. This produces the desired 75% of the final measurement results in the `1` state.  
+
+![image](https://github.com/user-attachments/assets/d065a752-06b2-4b88-ab9c-68ab8071b560)
+
+Level File (copy then paste into Qubit Factory)
+```javascript
+{"name":"H.D+: Quality Control II","tag":"vaziraniQuantum","version":"v1.1.2","tiles":[-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,29,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,21,-1,4,2,2,64,2,2,2,2,2,2,5,-1,4,64,5,-1,-1,21,-1,1,4,2,64,2,2,2,5,-1,4,11,2,11,64,65,-1,-1,21,-1,1,1,4,64,5,-1,4,11,2,11,11,2,11,64,65,-1,-1,21,-1,1,1,1,-1,3,70,6,3,70,6,3,70,6,-1,1,24,22,91,-1,1,1,1,4,64,68,2,2,68,2,2,68,64,84,3,60,84,-1,-1,69,69,69,69,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,77,77,77,77,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],"gates":[[4,4,"qCombine","free",0,0,0,2,1],[4,3,"qCombine","free",0,0,0,2,1],[4,2,"qCombine","free",0,0,0,2,1],[5,6,"qCombine","free",0,0,0,2,1],[13,6,"qCombine","free",0,0,0,2,1],[14,4,"qCombine","free",0,0,0,2,1],[14,3,"qCombine","free",0,0,0,2,1],[14,2,"qCombine","free",0,0,0,2,1],[6,5,"qControl","free",0,0,0,0,-1],[9,5,"qControl","free",0,0,0,0,-1],[12,5,"qControl","free",0,0,0,0,-1],[6,6,"qFlip","free",0,1.570796326795,0,0,-1],[6,6,"qFlip","free",0,1.570796326795,1,0,-1],[9,6,"qFlip","free",0,1.570796326795,0,0,-1],[9,6,"qFlip","free",0,1.570796326795,1,0,-1],[12,6,"qFlip","free",0,1.570796326795,0,1,-1],[12,6,"qFlip","free",0,1.570796326795,1,0,-1],[4,7,"qFlip","free",1,5.497787143782,0,0,-1],[3,7,"qFlip","free",1,0.785398163397,0,0,-1],[2,7,"qFlip","free",1,0.785398163397,0,0,-1],[1,7,"qFlip","free",1,0.785398163397,0,0,-1],[4,9,"qCreate","free",3,0,0,0,1],[3,9,"qCreate","free",3,0,0,0,1],[2,9,"qCreate","free",3,0,0,0,1],[1,9,"qCreate","free",3,0,0,0,1],[14,6,"trash","free",0,0.785398163397,0,0,-1],[15,4,"qCombine","free",1,0,0,0,-1],[15,3,"qCombine","free",1,0,0,0,-1],[16,6,"measure","free",0,1.570796326795,0,0,-1],[17,6,"trash","free",0,0.785398163397,0,0,-1],[18,5,"compare","free",0,0.785398163397,0,0,-1]]}
+```
