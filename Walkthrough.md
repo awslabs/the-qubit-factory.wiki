@@ -108,3 +108,5 @@ There are many different ways that each problem within _The Qubit Factory_ can b
 
 [H.B+: Beam Me Up II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.B%E2%80%90Plus:-Beam-Me-Up-II)
 
+[H.C+: Correction II](https://github.com/awslabs/the-qubit-factory/wiki/Walkthrough-%E2%80%90-Hybrid.C%E2%80%90Plus:-Correction-II)
+
