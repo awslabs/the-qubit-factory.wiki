@@ -1,4 +1,7 @@
 Patch notes (post release):
+v1.1.3
+* Minor graphical overhaul: added some filters and textual overlays. The previous version graphics are recovered using the "med" graphics settings in the options.
+
 v1.1.2
 * Added a link on the title screen to the (newly created) game walkthrough.
 * Removed the game dimming when the window focus is lost.
