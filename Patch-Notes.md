@@ -1,4 +1,7 @@
 Patch notes (post release):
+v1.1.4
+* Minor graphical fixes.
+
 v1.1.3
 * Minor graphical overhaul: added some filters and textual overlays. The previous version graphics are recovered using the "med" graphics settings in the options.
 
