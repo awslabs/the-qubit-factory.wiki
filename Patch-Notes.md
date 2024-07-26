@@ -1,5 +1,8 @@
 Patch notes (post release):
 
+v1.1.5
+* Fixed a small bug with the Administron messages failing to auto-play.
+
 v1.1.4
 * Minor graphical fixes.
 
