@@ -1,4 +1,5 @@
 Patch notes (post release):
+
 v1.1.4
 * Minor graphical fixes.
 
