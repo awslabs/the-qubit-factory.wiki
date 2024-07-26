@@ -1,5 +1,8 @@
 Patch notes (post release):
 
+v1.1.6
+* Tweaked level CII.A to make it slightly easier. On existing an save file players will first need to clear the board to see these changes.
+
 v1.1.5
 * Fixed a small bug with the Administron messages failing to auto-play.
 
