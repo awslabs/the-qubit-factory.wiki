@@ -2,6 +2,9 @@ Patch notes (post release):
 
 v1.1.6
 * Tweaked level CII.A to make it slightly easier. On existing an save file players will first need to clear the board to see these changes.
+* Modified "delay" gates to increase delay limit up to 80 ticks (up from previous limit of 7 ticks).
+* Fixed bug in level select that sometimes caused "Starred" level count to display incorrectly. 
+* Added link to QCoder: Quantum Competitive Programming (you should try it out!).
 
 v1.1.5
 * Fixed a small bug with the Administron messages failing to auto-play.
