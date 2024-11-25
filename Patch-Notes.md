@@ -1,5 +1,8 @@
 Patch notes (post release):
 
+v1.1.7
+* Tweaked the input generation on levels {H.E, H.E+, H.F, H.F+}. Now failing the task with a specific set of inputs will trigger the factory to repeat with the same inputs. This is intended prevent players from cheesing these levels; factories must now be designed in such a way as to have a high success probability for all inputs.  
+
 v1.1.6
 * Tweaked level CII.A to make it slightly easier. On existing an save file players will first need to clear the board to see these changes.
 * Modified "delay" gates to increase delay limit up to 80 ticks (up from previous limit of 7 ticks).
